@@ -36,10 +36,19 @@
             overflow-wrap: break-word;
         }
 
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            margin-bottom: 0.6em;
+        }
+
         h1 {
             font-size: 1.65rem;
             line-height: 1.2;
-            margin: 0 0 0.4em 0;
+            margin: 0;
         }
 
         h1 a {
@@ -49,6 +58,10 @@
 
         h1 a:hover {
             text-decoration: underline;
+        }
+
+        header nav a {
+            font-size: 0.95rem;
         }
 
         .container {
@@ -144,6 +157,9 @@
     <div class="page">
         <header>
             <h1><a href="https://agrawal-d.github.io/">agrawal-d's home page</a></h1>
+            <nav>
+                <a href="https://blog.agrawal-d.com">Blog</a>
+            </nav>
         </header>
         <main>
             <div class="container">

@@ -20,6 +20,7 @@
             width: 600px;
             max-width: 100%;
             margin: 0 auto;
+            overflow-wrap: break-word;
         }
 
         .container {
@@ -30,10 +31,30 @@
 
         .image {
             flex: 0 0 auto;
+            max-width: 100%;
+        }
+
+        .image img {
+            max-width: 100%;
+            height: auto;
+            display: block;
         }
 
         .content {
             flex: 1;
+            min-width: 0;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .content {
+                flex: none;
+                width: 100%;
+            }
         }
 
         hr {

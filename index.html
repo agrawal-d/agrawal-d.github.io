@@ -14,6 +14,19 @@
 
         body {
             font-family: Arial, sans-serif;
+            line-height: 1.5;
+            color: #111;
+            background-color: #fff;
+            margin: 0;
+            padding: 20px 16px;
+        }
+
+        a {
+            color: #0044aa;
+        }
+
+        a:hover {
+            color: #002b6b;
         }
 
         .page {
@@ -23,10 +36,26 @@
             overflow-wrap: break-word;
         }
 
+        h1 {
+            font-size: 1.65rem;
+            line-height: 1.2;
+            margin: 0 0 0.4em 0;
+        }
+
+        h1 a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        h1 a:hover {
+            text-decoration: underline;
+        }
+
         .container {
             display: flex;
             flex-direction: row;
-            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
         }
 
         .image {
@@ -45,10 +74,19 @@
             min-width: 0;
         }
 
+        .content p {
+            margin: 0 0 0.75em 0;
+        }
+
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+
         @media (max-width: 500px) {
             .container {
                 flex-direction: column;
                 align-items: center;
+                gap: 4px;
             }
 
             .content {
@@ -58,76 +96,96 @@
         }
 
         hr {
-            margin-top: 1em;
-            margin-bottom: 1em;
+            margin: 1.25em 0;
             border: 0;
             border-top: 1px solid #ccc;
         }
 
-        ul {
+        .projects {
             list-style-type: none;
             padding: 0;
+            margin: 0;
         }
 
-        ul li {
+        .projects li {
             background-color: #f4bc0b;
-            border-radius: 25px;
-            padding: 25px;
-            margin-bottom: 1em;
+            padding: 12px 16px;
+            margin-bottom: 10px;
         }
 
-        ul li:not(:last-child) {
-            border-bottom: 1px solid #e6e6e6;
+        .projects li:last-child {
+            margin-bottom: 0;
+        }
+
+        .projects h2 {
+            font-size: 1.15rem;
+            line-height: 1.25;
+            margin: 0 0 0.25em 0;
+        }
+
+        .projects p {
+            font-size: 0.92rem;
+            margin: 0 0 0.4em 0;
+        }
+
+        .projects a {
+            color: #002b6b;
+            font-size: 0.92rem;
+            font-weight: bold;
+        }
+
+        footer {
+            font-size: 0.9rem;
         }
     </style>
 </head>
 
 <body>
     <div class="page">
-        <a href="https://agrawal-d.github.io/">
-            <h1>agrawal-d's home page</h1>
-        </a>
-        <div class="container">
-            <div class="image">
-                <img src="./tux-ram.png" alt="Penguin with a RAM stick in mouth" width="200" height="200" />
-            </div>
+        <header>
+            <h1><a href="https://agrawal-d.github.io/">agrawal-d's home page</a></h1>
+        </header>
+        <main>
+            <div class="container">
+                <div class="image">
+                    <img src="./tux-ram.png" alt="Penguin with a RAM stick in mouth" width="160" height="160" />
+                </div>
 
-            <div class="content">
-                <p>
-                    Hi, I'm <a href="https://github.com/agrawal-d/">agrawal-d</a>. I'm
-                    an open source developer. I enjoy building fun and useful software.
-                    On this website, you will find links to some of my projects.
-                </p>
-                <p>
-                    You can reach me at &lt;My GitHub username&gt;@outlook.com.
-                </p>
+                <div class="content">
+                    <p>
+                        Hi, I'm <a href="https://github.com/agrawal-d/">agrawal-d</a>. I'm
+                        an open source developer. I enjoy building fun and useful software.
+                        On this website, you will find links to some of my projects.
+                    </p>
+                    <p>
+                        You can reach me at &lt;my github username&gt;@outlook.com.
+                    </p>
+                </div>
             </div>
-        </div>
-        <hr>
-        <ul>
-            <li>
-                <h2>Cph</h2>
-                <small>A VS Code extension that makes judging, compiling, and downloading problems for competitive
-                    programming easy. </small>
-                <br>
-                <a href="https://github.com/agrawal-d/cph">Visit</a>
-            </li>
-            <li>
-                <h2>Rs-lox-compiler</h2>
-                <small>An interpreter for the Lox programming language in Rust. Runs offline in the browser using WASM.
-                </small>
-                <br>
-                <a href="https://agrawal-d.com/rs-lox-compiler">Visit</a>
-            </li>
-            <li>
-                <h2>Web-clang-format</h2>
-                <small> Clang format in the browser, powered by Web-Assembly.</small>
-                <br>
-                <a href="https://agrawal-d.com/web-clang-format">Visit</a>
-            </li>
-        </ul>
-        <hr>
-        <a href="https://github.com/agrawal-d/agrawal-d.github.io">Source code for this website</a>
+            <hr />
+            <ul class="projects">
+                <li>
+                    <h2>Cph</h2>
+                    <p>A VS Code extension that makes judging, compiling, and downloading problems for competitive
+                        programming easy.</p>
+                    <a href="https://github.com/agrawal-d/cph">Visit</a>
+                </li>
+                <li>
+                    <h2>Rs-lox-compiler</h2>
+                    <p>An interpreter for the Lox programming language in Rust. Runs offline in the browser using WASM.</p>
+                    <a href="https://agrawal-d.com/rs-lox-compiler">Visit</a>
+                </li>
+                <li>
+                    <h2>Web-clang-format</h2>
+                    <p>Clang format in the browser, powered by Web-Assembly.</p>
+                    <a href="https://agrawal-d.com/web-clang-format">Visit</a>
+                </li>
+            </ul>
+        </main>
+        <hr />
+        <footer>
+            <a href="https://github.com/agrawal-d/agrawal-d.github.io">Source code for this website</a>
+        </footer>
     </div>
 </body>
 
